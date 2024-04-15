@@ -8,15 +8,19 @@ Relief on the side indicates production factory, as usual with Soviet-made headp
 
 ## Leningrad factory
 
-Smooth conical strain reliefs.
+Smooth strain reliefs.
 
 ![image](https://github.com/ludoo/HeadphoneGits/assets/66007/4436b487-1cda-4ff3-92b8-49ac20d84441)
+
+> TODO(ludo): take better shots
 
 ## Kishinev factory
 
 Different grilles, ridged strain reliefs.
 
-![image](https://github.com/ludoo/HeadphoneGits/assets/66007/03b94a73-a4ef-45f4-8ba5-b9f2a28fd6e8)
+![image](https://github.com/ludoo/HeadphoneGits/assets/66007/0918833d-9f0e-447a-a37c-2a9f8d1d390f)
+
+> TODO(ludo): take better shots
 
 ## Unidentified factory
 
