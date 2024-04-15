@@ -21,7 +21,7 @@ Smooth strain reliefs.
 
 ## Kishinev factory
 
-Different grilles, ridged strain reliefs.
+Different grilles, ridged strain reliefs, USSR logo before "Amfiton" relief.
 
 ![image](https://github.com/ludoo/HeadphoneGits/assets/66007/0918833d-9f0e-447a-a37c-2a9f8d1d390f)
 
