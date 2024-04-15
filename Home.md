@@ -6,4 +6,4 @@ You can get in touch with us on Head-Fi ([Kabeer](https://www.head-fi.org/member
 
 ### Planars
 
-- [Amfiton TDS-15]
+- [[Amfiton TDS-15|Amfiton TDS-15]]
