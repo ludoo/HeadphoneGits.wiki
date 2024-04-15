@@ -1,6 +1,11 @@
 # Driver details
 
+Picture of driver from unidentified factory.
 
+![image](https://github.com/ludoo/HeadphoneGits/assets/66007/9bb6bc01-8a8b-4732-9c2b-36069255c65e)
+
+
+> TODO: add details in this section and pictures of driver differences
 
 # Production factories
 
@@ -27,3 +32,7 @@ Different grilles, ridged strain reliefs.
 No "stereo" relief on left side of cups, colored strain relief similar to the TDS-16/16 (indicative of Ukrainian manufacturing?).
 
 ![image](https://github.com/ludoo/HeadphoneGits/assets/66007/c20f4073-833e-40ce-8175-fe6dd9901a8e)
+
+# Measurements
+
+> TODO(ludo): add measurements
