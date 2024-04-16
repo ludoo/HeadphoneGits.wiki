@@ -15,12 +15,6 @@
 - [recommended pads](https://www.aliexpress.com/item/1005005583913815.html?spm=a2g0o.order_list.order_list_main.50.769e1802N21afG)   
   Sony MDR-ZX100/ZX110/ZX300/V150/V300 flat corrugated pads, cut the bottom lip and fix using double-sided tape
 
-# Driver details
-
-Picture of driver from the Head-Fi archives.
-
-![image](https://github.com/ludoo/HeadphoneGits/assets/66007/9bb6bc01-8a8b-4732-9c2b-36069255c65e)
-
 # Production factories
 
 Relief on the side indicates production factory, as usual with Soviet-made headphones. Cable strain reliefs are also different.
