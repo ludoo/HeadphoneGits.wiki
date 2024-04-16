@@ -1,3 +1,11 @@
+**Impedance:** 16 Ohm  
+**Sensitivity:** 94 dB  
+**Frequency range:** 20-20,000 Hz  
+**Rated power:** 2 mW  
+**Nameplate power:** 1000 mW  
+**Dimensions:** 240*195*75  
+**Weight:** 300 grams
+
 # Links
 
 - [lossy.ru thread](http://www.lossy.ru/forums/showthread.php?t=30)
