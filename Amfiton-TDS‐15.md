@@ -49,11 +49,16 @@ Different grilles, ridged strain reliefs, USSR logo before "Amfiton" marking can
 
 > TODO(ludo): take better shots
 
-## Unidentified factory
+## Unidentified versions
 
 No "stereo" relief on left side of cups, colored strain relief similar to the TDS-16/16 (indicative of Ukrainian manufacturing?).
 
 ![image](https://github.com/ludoo/HeadphoneGits/assets/66007/c20f4073-833e-40ce-8175-fe6dd9901a8e)
+
+Different markings on the cups.
+
+![image](https://github.com/ludoo/HeadphoneGits/assets/66007/58251b5b-0be0-424c-b04d-f61aef245b5e)
+
 
 # Measurements
 
