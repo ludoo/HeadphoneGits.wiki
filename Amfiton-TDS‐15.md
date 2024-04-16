@@ -1,6 +1,10 @@
+# Links
+
+- [lossy.ru thread](http://www.lossy.ru/forums/showthread.php?t=30)
+
 # Driver details
 
-Picture of driver from unidentified factory.
+Picture of driver from the Head-Fi archives.
 
 ![image](https://github.com/ludoo/HeadphoneGits/assets/66007/9bb6bc01-8a8b-4732-9c2b-36069255c65e)
 
