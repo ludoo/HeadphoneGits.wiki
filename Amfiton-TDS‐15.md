@@ -31,9 +31,11 @@ Relief on the side indicates production factory, as usual with Soviet-made headp
 
 ## Leningrad factory
 
-Smooth strain reliefs.
+Smooth strain reliefs. "Stereo" markings on cup can be missing.
 
 ![image](https://github.com/ludoo/HeadphoneGits/assets/66007/4436b487-1cda-4ff3-92b8-49ac20d84441)
+![image](https://github.com/ludoo/HeadphoneGits/assets/66007/d2e747e9-ff21-4597-b6ef-e593927cbbbd)
+
 
 > TODO(ludo): take better shots
 
