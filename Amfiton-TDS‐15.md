@@ -4,7 +4,13 @@
 **Rated power:** 2 mW  
 **Nameplate power:** 1000 mW  
 **Dimensions:** 240*195*75  
-**Weight:** 300 grams
+**Weight:** 300 grams  
+**Magnet brand:** 15BA300  
+**Dimensions of magnetic rods:** 55*6*3.5 mm  
+**Membrane material:** polyethylene terephthalate film, aluminum foil FDL-A-2 15 microns  
+**Thickness of coil conductors:** 10 microns  
+**Number of turns:** 10  
+**Cable brand:** LPPV 4*0.8 mm2
 
 # Links
 
