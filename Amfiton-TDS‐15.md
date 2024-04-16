@@ -4,7 +4,7 @@
 
 # Maintenance info
 
-- [recommended pads](https://www.aliexpress.com/item/1005005583913815.html?spm=a2g0o.order_list.order_list_main.50.769e1802N21afG) \ 
+- [recommended pads](https://www.aliexpress.com/item/1005005583913815.html?spm=a2g0o.order_list.order_list_main.50.769e1802N21afG)   
   Sony MDR-ZX100/ZX110/ZX300/V150/V300 flat corrugated pads, cut the bottom lip and fix using double-sided tape
 
 # Driver details
