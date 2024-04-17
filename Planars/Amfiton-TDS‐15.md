@@ -51,15 +51,17 @@ Different grilles, ridged strain reliefs, USSR logo before "Amfiton" marking can
 
 > TODO(ludo): take better shots
 
+# [Sverdlovsk](http://www.lossy.ru/forums/showpost.php?p=26644&postcount=267)?
+
+Different markings on the cups, seems related to [this model](http://www.lossy.ru/forums/showpost.php?p=26635&postcount=265).
+
+<a href="https://github.com/ludoo/HeadphoneGits/assets/66007/58251b5b-0be0-424c-b04d-f61aef245b5e"><img src="https://github.com/ludoo/HeadphoneGits/assets/66007/58251b5b-0be0-424c-b04d-f61aef245b5e" width="360" /></a>
+
 ## Unidentified versions
 
 No "stereo" relief on left side of cups, colored strain relief similar to the TDS-16/16 (indicative of Ukrainian manufacturing?).
 
 <a href="https://github.com/ludoo/HeadphoneGits/assets/66007/c20f4073-833e-40ce-8175-fe6dd9901a8e"><img src="https://github.com/ludoo/HeadphoneGits/assets/66007/c20f4073-833e-40ce-8175-fe6dd9901a8e" width="360" /></a>
-
-Different markings on the cups, seems related to [this model](http://www.lossy.ru/forums/showpost.php?p=26635&postcount=265).
-
-<a href="https://github.com/ludoo/HeadphoneGits/assets/66007/58251b5b-0be0-424c-b04d-f61aef245b5e"><img src="https://github.com/ludoo/HeadphoneGits/assets/66007/58251b5b-0be0-424c-b04d-f61aef245b5e" width="360" /></a>
 
 # Measurements
 
