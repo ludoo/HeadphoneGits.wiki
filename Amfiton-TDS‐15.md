@@ -22,7 +22,11 @@ Frequency response from manual.
 
 # Maintenance info
 
-Replacement pads can be found on Aliexpress: [Sony MDR-ZX100 / V150 corrugated pads](https://www.aliexpress.com/item/1005005583913815.html?spm=a2g0o.order_list.order_list_main.50.769e1802N21afG) are a good substitute. Just cut the bottom lip and fix using double-sided tape.
+Replacement pads can be found on Aliexpress: [Sony MDR-ZX100 / V150 corrugated pads](https://www.aliexpress.com/item/1005005583913815.html?spm=a2g0o.order_list.order_list_main.50.769e1802N21afG) are a good substitute. Just cut the bottom lip and fix using double-sided tape. To protect the driver, small discs of acoustically neutral foam can be used to cover the pad holes.
+
+Once pads are replaced damping is generally very easy: soft woolen or synthetic tissue seems to work well, one or two discs in the back are generally enough. Cotton pads as used in the Russian forum also work, but tend to reduce mids and raise highs too much for these headphones.
+
+Disassembly is very easy: remove the silver outer rings rings, then flex the clips to slide the driver assembly out.
 
 # Production variance
 
