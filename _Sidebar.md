@@ -1,1 +1,1 @@
-<h3 class="Box-title d-flex flex-items-center">Sitemap</h3>
+<span>Sitemap</span>
