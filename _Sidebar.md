@@ -1,1 +1,1 @@
-<h3 class="Box-title" style="margin: 0 0 0 0">Sitemap</h3>
+<h3 class="Box-title" margin-top="0">Sitemap</h3>
