@@ -58,4 +58,6 @@ Different markings on the cups.
 
 # Measurements
 
-> TODO(ludo): add measurements
+Flat plate custom rig measurements using an Umik-1 microphone. Red = Leningrad version, Blue = Kishinev green version, Grey = Stax L500 as reference.
+
+![image](https://github.com/ludoo/HeadphoneGits/assets/66007/9d6c3889-b3c8-4ee7-83cb-d0fd6ee77a30)
