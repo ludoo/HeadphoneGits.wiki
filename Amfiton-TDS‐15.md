@@ -12,7 +12,7 @@
 **Number of turns:** 10  
 **Cable brand:** LPPV 4*0.8 mm2
 
-Frequency response from manual.
+Frequency response from manual ([recent measurements](#measurements) at the bottom of the page).
 ![image](https://github.com/ludoo/HeadphoneGits/assets/66007/33751426-a43a-4eba-9304-9eb746ad147a)
 
 
