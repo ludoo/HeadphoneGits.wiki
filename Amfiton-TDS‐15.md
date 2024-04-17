@@ -20,7 +20,7 @@ Frequency response from manual.
 
 - [lossy.ru thread](http://www.lossy.ru/forums/showthread.php?t=30)
 
-# Maintenance info
+# Modding
 
 Replacement pads can be found on Aliexpress: [Sony MDR-ZX100 / V150 corrugated pads](https://www.aliexpress.com/item/1005005583913815.html?spm=a2g0o.order_list.order_list_main.50.769e1802N21afG) are a good substitute. Just cut the bottom lip and fix using double-sided tape. To protect the driver, small discs of acoustically neutral foam can be used to cover the pad holes.
 
