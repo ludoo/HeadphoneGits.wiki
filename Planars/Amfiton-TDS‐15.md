@@ -18,7 +18,8 @@ Frequency response from manual ([recent measurements](#measurements) at the bott
 
 # Links
 
-- [lossy.ru thread](http://www.lossy.ru/forums/showthread.php?t=30)
+- [lossy.ru TDS-15 thread](http://www.lossy.ru/forums/showthread.php?t=30)
+- [lossy.ru driver repair post](http://www.lossy.ru/forums/showpost.php?p=22061&postcount=5)
 
 # Modding
 
