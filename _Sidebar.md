@@ -1,4 +1,5 @@
-<p><b>Vintage Planars</b></p>
+<b>Vintage Planars</b>
+<br>
 <ul>
 <li>Soviet Planars</li>
 <ul>
