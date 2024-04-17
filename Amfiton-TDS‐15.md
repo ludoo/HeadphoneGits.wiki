@@ -41,9 +41,8 @@ Smooth strain reliefs. "Stereo" markings on cup can be missing.
 
 Different grilles, ridged strain reliefs, USSR logo before "Amfiton" marking can be replaced by dots, markings can be colored in gold.
 
-![image](https://github.com/ludoo/HeadphoneGits/assets/66007/0918833d-9f0e-447a-a37c-2a9f8d1d390f)
-![image](https://github.com/ludoo/HeadphoneGits/assets/66007/153680d7-af47-4a49-9c2c-d667a13855cc)
-
+<a href="https://github.com/ludoo/HeadphoneGits/assets/66007/0918833d-9f0e-447a-a37c-2a9f8d1d390f"><img src="https://github.com/ludoo/HeadphoneGits/assets/66007/0918833d-9f0e-447a-a37c-2a9f8d1d390f" width="360" /></a>
+<a href="https://github.com/ludoo/HeadphoneGits/assets/66007/153680d7-af47-4a49-9c2c-d667a13855cc"><img src="https://github.com/ludoo/HeadphoneGits/assets/66007/153680d7-af47-4a49-9c2c-d667a13855cc" width="360" /></a>
 
 > TODO(ludo): take better shots
 
