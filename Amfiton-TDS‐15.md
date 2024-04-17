@@ -32,8 +32,8 @@ Relief on the side indicates production factory, as usual with Soviet-made headp
 
 Smooth strain reliefs. "Stereo" markings on cup can be missing.
 
-<a href="https://github.com/ludoo/HeadphoneGits/assets/66007/4436b487-1cda-4ff3-92b8-49ac20d84441"><img src="https://github.com/ludoo/HeadphoneGits/assets/66007/4436b487-1cda-4ff3-92b8-49ac20d84441" width="720" /></a>
-<a href="https://github.com/ludoo/HeadphoneGits/assets/66007/d2e747e9-ff21-4597-b6ef-e593927cbbbd"><img src="https://github.com/ludoo/HeadphoneGits/assets/66007/d2e747e9-ff21-4597-b6ef-e593927cbbbd" width="720" /></a>
+<a href="https://github.com/ludoo/HeadphoneGits/assets/66007/4436b487-1cda-4ff3-92b8-49ac20d84441"><img src="https://github.com/ludoo/HeadphoneGits/assets/66007/4436b487-1cda-4ff3-92b8-49ac20d84441" width="360" /></a>
+<a href="https://github.com/ludoo/HeadphoneGits/assets/66007/d2e747e9-ff21-4597-b6ef-e593927cbbbd"><img src="https://github.com/ludoo/HeadphoneGits/assets/66007/d2e747e9-ff21-4597-b6ef-e593927cbbbd" width="360" /></a>
 
 > TODO(ludo): take better shots
 
