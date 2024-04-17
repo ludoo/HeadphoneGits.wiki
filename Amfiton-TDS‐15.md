@@ -37,7 +37,7 @@ Smooth strain reliefs. "Stereo" markings on cup can be missing.
 
 > TODO(ludo): take better shots
 
-## Kishinev factory
+## Chișinău (Kishinev) factory
 
 Different grilles, ridged strain reliefs, USSR logo before "Amfiton" marking can be replaced by dots, markings can be colored in gold.
 
