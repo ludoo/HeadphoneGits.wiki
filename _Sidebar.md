@@ -1,7 +1,7 @@
-<h4>Vintage Planars</h4>
-<details open>
-  <summary>Soviet Planars</summary>
+<p><b>Vintage Planars</b></p>
+<ul>
+<li>Soviet Planars</li>
 <ul>
 <li><a href="">Amfiton TDS-15</a></li>
 </ul>
-</details>
+</ul>
